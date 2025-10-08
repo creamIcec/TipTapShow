@@ -70,6 +70,10 @@ public class KeystrokeOverlay
         {
             unfinishedRows.add(new Row(x, 0, updatedRowWidth, updatedRowHeightNormal, new KeyBinding[]{client.options.attackKey, client.options.useKey}));
         }
+        if (config.showSneak)
+        {
+            unfinishedRows.add(new Row(x, 0, updatedRowWidth, updatedRowHeightSmall, new KeyBinding[]{client.options.sneakKey}));
+        }
         if (config.showJump)
         {
             unfinishedRows.add(new Row(x, 0, updatedRowWidth, updatedRowHeightSmall, new KeyBinding[]{client.options.jumpKey}));

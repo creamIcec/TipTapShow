@@ -93,6 +93,10 @@ public class ClothConfigScreenFactory
                 .setDefaultValue(true)
                 .setTooltip(Text.translatable("config.tiptapshow.description.showmovement"))
                 .setSaveConsumer(newValue -> TipTapShowMod.config.showMovement = newValue).build());
+        keyDisplay.add(entryBuilder.startBooleanToggle(Text.translatable("config.tiptapshow.option.showsneak"), TipTapShowMod.config.showSneak)
+                .setDefaultValue(false)
+                .setTooltip(Text.translatable("config.tiptapshow.description.showsneak"))
+                .setSaveConsumer(newValue -> TipTapShowMod.config.showSneak = newValue).build());
         keyDisplay.add(entryBuilder.startBooleanToggle(Text.translatable("config.tiptapshow.option.showjump"), TipTapShowMod.config.showJump)
                 .setDefaultValue(true)
                 .setTooltip(Text.translatable("config.tiptapshow.description.showjump"))

@@ -40,6 +40,8 @@
   "config.tiptapshow.description.verticalslider": "The vertical position to display the overlay at",
   "config.tiptapshow.option.showmovement": "Show Movement",
   "config.tiptapshow.description.showmovement": "Whether to show the movement keys",
+  "config.tiptapshow.option.showsneak": "Show Sneak",
+  "config.tiptapshow.description.showsneak": "Whether to show the sneak key",
   "config.tiptapshow.option.showjump": "Show Jump",
   "config.tiptapshow.description.showjump": "Whether to show the jump key",
   "config.tiptapshow.option.showclick": "Show Click",

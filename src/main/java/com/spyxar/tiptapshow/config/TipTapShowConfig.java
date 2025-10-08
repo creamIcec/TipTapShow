@@ -39,6 +39,7 @@ public final class TipTapShowConfig
     public boolean showMovement = true;
     public boolean showJump = true;
     public boolean showClick = true;
+    public boolean showSneak = false;
 
     private TipTapShowConfig() {}
 
